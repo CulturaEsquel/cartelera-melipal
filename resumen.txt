@@ -1,10 +1,5 @@
-Día: 24 AL 27 NOV
-Evento: BITÁCORAS | TALLERES MUNICIPALES DE ARTE
-Categoría: Muestra estática
-Lugar: Museo Histórico Municipal
-
-Día: 28 NOV
-Hora: 16:30 h
-Evento: ENCUENTRO AWEN
-Categoría: Música
-Lugar: Centro Cultural Esquel Melipal
+Día: 6 DIC
+Hora: 21:00 h
+Evento: AZABACHE
+Categoría: Danza
+Lugar: Auditorio Municipal

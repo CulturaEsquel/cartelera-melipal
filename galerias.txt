@@ -1,6 +1,6 @@
-eventos: 7
-talleres: 13
-muestras: 3
+eventos: 8
+talleres: 11
+muestras: 4
 
 
 

@@ -1,3 +1,9 @@
+Día: 11 DIC
+Hora: 21:00 h
+Evento: XVI MUESTRA DE ALUMNAS | LA FARAONA
+Categoría: Danza
+Lugar: Auditorio Municipal
+
 Día: 12 DIC
 Hora: 10:00 h
 Evento: CIERRE Y MUESTRA ANUAL | TALLERES PERTENECER
@@ -11,6 +17,12 @@ Categoría: Danza
 Lugar: Auditorio Municipal
 
 Día: 12 DIC
+Hora: 17:00 h
+Evento: NUESTRA MIRADA SOBRE EL PAISAJE DE LEPÁ
+Categoría: Muestra de arte
+Lugar: Centro Cultural Esquel Melipal
+
+Día: 12 DIC
 Hora: 18:00 h
 Evento: CONCIERTO DE FIN DE AÑO | ORQUESTA PU PICHIKECHE
 Categoría: Música
@@ -22,10 +34,34 @@ Evento: CACHICHIEN | LA CUÁTICA
 Categoría: Impro teatro
 Lugar: Centro Cultural Esquel Melipal
 
+Día: 13 DIC
+Hora: 19:00 h
+Evento: RAQS SHARQI
+Categoría: Danza
+Lugar: Auditorio Municipal
+
+Día: 13 DIC
+Hora: 19:00 h
+Evento: MUESTRA DE FIN DE AÑO | ESCUELA DE MÚSICA SUNA.MUSICA
+Categoría: Música
+Lugar: Centro Cultural Esquel Melipal
+
+Día: 13 DIC
+Hora: 20:00 h
+Evento: VELADA ESQUEL LITERARIO
+Categoría: Premiación
+Lugar: Asociación Galesa
+
 Día: 14 DIC
 Hora: 22:00 h
 Evento: CHRISTIAN MILANI EN VIVO
 Categoría: Música
+Lugar: Auditorio Municipal
+
+Día: 16 DIC
+Hora: 20:30 h
+Evento: ALMA Y TIEMPO | BALLET PIUQUE
+Categoría: Danza
 Lugar: Auditorio Municipal
 
 Día: 20 y 21 DIC

@@ -1,20 +1,38 @@
-Día: 14 DIC
-Hora: 22:00 h
-Evento: CHRISTIAN MILANI EN VIVO
-Categoría: Música
-Lugar: Auditorio Municipal
-
 Día: 16 DIC
 Hora: 20:30 h
 Evento: ALMA Y TIEMPO | BALLET PIUQUE
 Categoría: Danza
 Lugar: Auditorio Municipal
 
+Día: 16 DIC
+Hora: 20:30 h
+Evento: CASCANUESES | Estudio de danzas María Taglioni
+Categoría: Danza
+Lugar: Centro Cultural Esquel Melipal
+
+Día: 19 DIC
+Hora: 20:00 h
+Evento: RESILIENCIA | AYEHUEN
+Categoría: Danza
+Lugar: Auditorio Municipal
+
+Día: 20 DIC
+Hora: 19:30 h
+Evento: Acto Académico | AYEHUEN
+Categoría: Danza
+Lugar: Centro Cultural Esquel Melipal
+
 Día: 20 y 21 DIC
 Hora: 21:30 h
 Evento: MUESTRA ANUAL | DANZA PURA
 Categoría: Danza
 Lugar: Auditorio Municipal
+
+Día: 23 DIC
+Hora: 21:00 h
+Evento: Obsevando el Sol | Plaza del Cielo
+Categoría: Ciclo de Charlas
+Lugar: Centro Cultural Esquel Melipal
 
 Día: 23 DIC
 Hora: 21:00 h

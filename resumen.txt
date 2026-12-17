@@ -1,12 +1,6 @@
-Día: 16 DIC
+Día: 18 DIC
 Hora: 20:30 h
-Evento: ALMA Y TIEMPO | BALLET PIUQUE
-Categoría: Danza
-Lugar: Auditorio Municipal
-
-Día: 16 DIC
-Hora: 20:30 h
-Evento: CASCANUESES | Estudio de danzas María Taglioni
+Evento: CASCANUECES | Estudio de danzas María Taglioni
 Categoría: Danza
 Lugar: Centro Cultural Esquel Melipal
 
